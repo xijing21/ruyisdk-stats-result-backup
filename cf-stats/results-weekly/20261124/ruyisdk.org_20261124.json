@@ -1,0 +1,330 @@
+{
+  "host": "ruyisdk.org",
+  "siteTag": "61eaa2a6ba3c48e1881cbbac7d7842b7",
+  "requested_window_local": "20261117000000-20261124000000",
+  "window_local": "20261117000000-20261124000000",
+  "window_utc": [
+    "2026-11-16T16:00:00Z",
+    "2026-11-23T16:00:00Z"
+  ],
+  "window_clamped": false,
+  "window_degraded": false,
+  "total": {
+    "visits": 920,
+    "pageloads": 1120
+  },
+  "by_referrer": {
+    "(direct)": {
+      "pageloads": 910,
+      "visits": 910
+    },
+    "github.com": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "ruyisdk.org": {
+      "pageloads": 200,
+      "visits": 0
+    }
+  },
+  "by_host": {
+    "ruyisdk.org": {
+      "pageloads": 1110,
+      "visits": 910
+    },
+    "127.0.0.1": {
+      "pageloads": 10,
+      "visits": 10
+    }
+  },
+  "by_country": {
+    "CN": {
+      "pageloads": 960,
+      "visits": 810
+    },
+    "US": {
+      "pageloads": 40,
+      "visits": 30
+    },
+    "HK": {
+      "pageloads": 40,
+      "visits": 10
+    },
+    "NG": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "ES": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "VN": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "BD": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "BO": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "AR": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "PK": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "DE": {
+      "pageloads": 10,
+      "visits": 0
+    }
+  },
+  "by_path": {
+    "/": {
+      "pageloads": 70,
+      "visits": 70
+    },
+    "/downloads/": {
+      "pageloads": 50,
+      "visits": 50
+    },
+    "/tryruyi/imager/": {
+      "pageloads": 50,
+      "visits": 50
+    },
+    "/en/docs/Package-Manager/cases/case5/": {
+      "pageloads": 40,
+      "visits": 40
+    },
+    "/en/tryruyi/imager/": {
+      "pageloads": 80,
+      "visits": 40
+    },
+    "/en/docs/IDE/": {
+      "pageloads": 40,
+      "visits": 40
+    },
+    "/en/news/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/en/contributors/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/packages/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/en/docs/category/ruyi-%E5%8C%85%E7%AE%A1%E7%90%86%E5%99%A8/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/en/docs/Package-Manager/cases/case4/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/docs/Package-Manager/packages/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/tryruyi/device/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/docs/Package-Manager/cases/case3/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/de/tryruyi/imager/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/about/": {
+      "pageloads": 30,
+      "visits": 20
+    },
+    "/news/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/docs/IDE/cases/sipeed-lpi4a-ide-hello-world/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/docs/intro/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/de/downloads/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/docs/category/ruyisdk-vscode-%E6%8F%92%E4%BB%B6/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/docs/intro/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/docs/VSCode-Plugins/packages/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/docs/Package-Manager/installation/": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "/en/riscv-specs/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/docs/Package-Manager/cases/case7/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/biweekly/2024/11/05/ruyisdk-biweekly-32/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/code_of_conduct/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/docs/IDE/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/de/docs/VSCode-Plugins/venv/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/de/docs/VSCode-Plugins/cases/case1/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/blog/2024/07/23/ruyi-0.15/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/de/docs/IDE/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/docs/VSCode-Plugins/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/StatisticalDataPages/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/docs/VSCode-Plugins/cases/case1/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/docs/legal/privacyPolicy/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/blog/2024/11/05/ruyi-0.21/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/blog/2025/12/30/ruyi-0.44/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/de/docs/category/%E4%BD%BF%E7%94%A8%EF%BF%BD%EF%BF%BD%E6%A1%88%E4%BE%8B": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/de/docs/category/ruyisdk-vscode-%E6%8F%92%E4%BB%B6/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/about/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/docs/category/ruyi-%E5%8C%85%E7%AE%A1%E7%90%86%E5%99%A8/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/blog/2025/06/24/ruyi-0.36/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/docs/VSCode-Plugins/installation/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/docs/Package-Manager/misc/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/de/docs/VSCode-Plugins/build/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/docs/category/ide-%E4%BD%BF%E7%94%A8%E6%A1%88%E4%BE%8B/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/docs/Package-Manager/cases/case2/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/tryruyi/device/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/docs/Package-Manager/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/en/docs/category/%E6%8F%92%E4%BB%B6%E4%BD%BF%E7%94%A8%E6%A1%88%E4%BE%8B/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/en/packages/": {
+      "pageloads": 30,
+      "visits": 0
+    },
+    "/en/issue/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/downloads": {
+      "pageloads": 30,
+      "visits": 0
+    },
+    "/packages": {
+      "pageloads": 30,
+      "visits": 0
+    },
+    "/news": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/en/": {
+      "pageloads": 10,
+      "visits": 0
+    }
+  },
+  "by_deviceType": {
+    "mobile": {
+      "pageloads": 550,
+      "visits": 480
+    },
+    "desktop": {
+      "pageloads": 570,
+      "visits": 440
+    }
+  }
+}

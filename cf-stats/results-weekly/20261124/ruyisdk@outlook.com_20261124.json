@@ -1,0 +1,573 @@
+{
+  "account": "ruyisdk@outlook.com",
+  "requested_window_local": "20261117000000-20261124000000",
+  "window_local": "20261117000000-20261124000000",
+  "window_utc": [
+    "2026-11-16T16:00:00Z",
+    "2026-11-23T16:00:00Z"
+  ],
+  "window_clamped": false,
+  "window_degraded": false,
+  "filter": "requestSource=\"eyeball\"",
+  "total": {
+    "requests": 40783,
+    "visits": 20670,
+    "edge_MB": 2305.79
+  },
+  "by_country": {
+    "US": {
+      "pageloads": 16031,
+      "visits": 10341
+    },
+    "NL": {
+      "pageloads": 2327,
+      "visits": 1997
+    },
+    "SG": {
+      "pageloads": 6919,
+      "visits": 1752
+    },
+    "CN": {
+      "pageloads": 4711,
+      "visits": 1330
+    },
+    "FR": {
+      "pageloads": 1446,
+      "visits": 859
+    },
+    "DE": {
+      "pageloads": 1015,
+      "visits": 772
+    },
+    "IT": {
+      "pageloads": 611,
+      "visits": 567
+    },
+    "GB": {
+      "pageloads": 631,
+      "visits": 474
+    },
+    "FI": {
+      "pageloads": 412,
+      "visits": 357
+    },
+    "PL": {
+      "pageloads": 372,
+      "visits": 286
+    },
+    "HK": {
+      "pageloads": 550,
+      "visits": 223
+    },
+    "BR": {
+      "pageloads": 619,
+      "visits": 204
+    },
+    "SE": {
+      "pageloads": 224,
+      "visits": 197
+    },
+    "CA": {
+      "pageloads": 150,
+      "visits": 74
+    },
+    "IN": {
+      "pageloads": 140,
+      "visits": 71
+    },
+    "KR": {
+      "pageloads": 80,
+      "visits": 70
+    },
+    "MX": {
+      "pageloads": 230,
+      "visits": 69
+    },
+    "JP": {
+      "pageloads": 529,
+      "visits": 60
+    },
+    "ID": {
+      "pageloads": 96,
+      "visits": 59
+    },
+    "CO": {
+      "pageloads": 571,
+      "visits": 55
+    },
+    "CZ": {
+      "pageloads": 55,
+      "visits": 49
+    },
+    "VN": {
+      "pageloads": 136,
+      "visits": 43
+    },
+    "AR": {
+      "pageloads": 321,
+      "visits": 42
+    },
+    "LT": {
+      "pageloads": 54,
+      "visits": 41
+    },
+    "EC": {
+      "pageloads": 307,
+      "visits": 40
+    },
+    "PH": {
+      "pageloads": 71,
+      "visits": 38
+    },
+    "ES": {
+      "pageloads": 121,
+      "visits": 37
+    },
+    "UA": {
+      "pageloads": 63,
+      "visits": 36
+    },
+    "BD": {
+      "pageloads": 117,
+      "visits": 34
+    },
+    "AU": {
+      "pageloads": 80,
+      "visits": 34
+    },
+    "VE": {
+      "pageloads": 284,
+      "visits": 32
+    },
+    "IE": {
+      "pageloads": 74,
+      "visits": 31
+    },
+    "CH": {
+      "pageloads": 56,
+      "visits": 31
+    },
+    "TR": {
+      "pageloads": 45,
+      "visits": 26
+    },
+    "BE": {
+      "pageloads": 44,
+      "visits": 22
+    },
+    "TH": {
+      "pageloads": 33,
+      "visits": 22
+    },
+    "CL": {
+      "pageloads": 51,
+      "visits": 20
+    },
+    "KZ": {
+      "pageloads": 38,
+      "visits": 19
+    },
+    "RU": {
+      "pageloads": 58,
+      "visits": 16
+    },
+    "MY": {
+      "pageloads": 49,
+      "visits": 16
+    },
+    "BO": {
+      "pageloads": 92,
+      "visits": 15
+    },
+    "TW": {
+      "pageloads": 98,
+      "visits": 14
+    },
+    "ZA": {
+      "pageloads": 88,
+      "visits": 14
+    },
+    "NO": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "PE": {
+      "pageloads": 30,
+      "visits": 9
+    },
+    "NZ": {
+      "pageloads": 11,
+      "visits": 8
+    },
+    "SA": {
+      "pageloads": 20,
+      "visits": 8
+    },
+    "DK": {
+      "pageloads": 10,
+      "visits": 8
+    },
+    "UZ": {
+      "pageloads": 12,
+      "visits": 8
+    },
+    "DZ": {
+      "pageloads": 35,
+      "visits": 7
+    },
+    "MA": {
+      "pageloads": 48,
+      "visits": 7
+    },
+    "AE": {
+      "pageloads": 48,
+      "visits": 7
+    },
+    "PK": {
+      "pageloads": 31,
+      "visits": 7
+    },
+    "IL": {
+      "pageloads": 18,
+      "visits": 6
+    },
+    "GR": {
+      "pageloads": 38,
+      "visits": 6
+    },
+    "SI": {
+      "pageloads": 6,
+      "visits": 6
+    },
+    "PT": {
+      "pageloads": 16,
+      "visits": 6
+    },
+    "IQ": {
+      "pageloads": 8,
+      "visits": 5
+    },
+    "EE": {
+      "pageloads": 5,
+      "visits": 4
+    },
+    "DO": {
+      "pageloads": 53,
+      "visits": 4
+    },
+    "JO": {
+      "pageloads": 14,
+      "visits": 4
+    },
+    "SY": {
+      "pageloads": 5,
+      "visits": 3
+    },
+    "EG": {
+      "pageloads": 9,
+      "visits": 3
+    },
+    "PA": {
+      "pageloads": 8,
+      "visits": 3
+    },
+    "NP": {
+      "pageloads": 12,
+      "visits": 3
+    },
+    "SK": {
+      "pageloads": 4,
+      "visits": 3
+    },
+    "KG": {
+      "pageloads": 4,
+      "visits": 3
+    },
+    "KW": {
+      "pageloads": 13,
+      "visits": 3
+    },
+    "TN": {
+      "pageloads": 28,
+      "visits": 3
+    },
+    "AZ": {
+      "pageloads": 12,
+      "visits": 3
+    },
+    "MD": {
+      "pageloads": 3,
+      "visits": 3
+    },
+    "KH": {
+      "pageloads": 10,
+      "visits": 3
+    },
+    "RO": {
+      "pageloads": 15,
+      "visits": 2
+    },
+    "NG": {
+      "pageloads": 17,
+      "visits": 2
+    },
+    "OM": {
+      "pageloads": 6,
+      "visits": 2
+    },
+    "AT": {
+      "pageloads": 4,
+      "visits": 2
+    },
+    "AM": {
+      "pageloads": 4,
+      "visits": 2
+    },
+    "UY": {
+      "pageloads": 6,
+      "visits": 2
+    },
+    "GT": {
+      "pageloads": 6,
+      "visits": 2
+    },
+    "MV": {
+      "pageloads": 9,
+      "visits": 2
+    },
+    "AF": {
+      "pageloads": 2,
+      "visits": 2
+    },
+    "GU": {
+      "pageloads": 19,
+      "visits": 2
+    },
+    "GP": {
+      "pageloads": 4,
+      "visits": 1
+    },
+    "PY": {
+      "pageloads": 17,
+      "visits": 1
+    },
+    "SV": {
+      "pageloads": 2,
+      "visits": 1
+    },
+    "CR": {
+      "pageloads": 11,
+      "visits": 1
+    },
+    "ZM": {
+      "pageloads": 9,
+      "visits": 1
+    },
+    "BG": {
+      "pageloads": 11,
+      "visits": 1
+    },
+    "MM": {
+      "pageloads": 1,
+      "visits": 1
+    },
+    "GE": {
+      "pageloads": 7,
+      "visits": 1
+    },
+    "RS": {
+      "pageloads": 2,
+      "visits": 0
+    },
+    "ET": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "MQ": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "LB": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "AL": {
+      "pageloads": 2,
+      "visits": 0
+    },
+    "KE": {
+      "pageloads": 12,
+      "visits": 0
+    },
+    "LV": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "BN": {
+      "pageloads": 2,
+      "visits": 0
+    },
+    "CI": {
+      "pageloads": 2,
+      "visits": 0
+    },
+    "TG": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "MN": {
+      "pageloads": 16,
+      "visits": 0
+    },
+    "TT": {
+      "pageloads": 4,
+      "visits": 0
+    },
+    "SN": {
+      "pageloads": 3,
+      "visits": 0
+    },
+    "AO": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "QA": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "GD": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "PS": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "LY": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "PR": {
+      "pageloads": 4,
+      "visits": 0
+    },
+    "HN": {
+      "pageloads": 3,
+      "visits": 0
+    },
+    "T1": {
+      "pageloads": 5,
+      "visits": 0
+    },
+    "ML": {
+      "pageloads": 2,
+      "visits": 0
+    },
+    "CW": {
+      "pageloads": 3,
+      "visits": 0
+    },
+    "BA": {
+      "pageloads": 9,
+      "visits": 0
+    },
+    "ME": {
+      "pageloads": 11,
+      "visits": 0
+    },
+    "BB": {
+      "pageloads": 3,
+      "visits": 0
+    },
+    "BH": {
+      "pageloads": 6,
+      "visits": 0
+    },
+    "XK": {
+      "pageloads": 3,
+      "visits": 0
+    },
+    "UG": {
+      "pageloads": 2,
+      "visits": 0
+    }
+  },
+  "by_host": {
+    "matrix.ruyisdk.org": {
+      "pageloads": 25376,
+      "visits": 13499
+    },
+    "boards.ruyisdk.org": {
+      "pageloads": 8470,
+      "visits": 3509
+    },
+    "board-docs-frontend.pages.dev": {
+      "pageloads": 6458,
+      "visits": 3309
+    },
+    "support-matrix-frontend-2cl.pages.dev": {
+      "pageloads": 400,
+      "visits": 337
+    },
+    "board-docs-frontend.pages.dev:443": {
+      "pageloads": 25,
+      "visits": 6
+    },
+    "boards.ruyisdk.org:8443": {
+      "pageloads": 4,
+      "visits": 4
+    },
+    "boards.ruyisdk.org:443": {
+      "pageloads": 2,
+      "visits": 2
+    },
+    "matrix.ruyisdk.org:443": {
+      "pageloads": 2,
+      "visits": 2
+    },
+    "support-matrix-frontend-2cl.pages.dev:443": {
+      "pageloads": 2,
+      "visits": 2
+    },
+    "www.ruyisdk.workers.dev": {
+      "pageloads": 33,
+      "visits": 0
+    },
+    "boards.ruyisdk.org:80": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "matrix.ruyisdk.org:2082": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "www.support-matrix-frontend-2cl.pages.dev": {
+      "pageloads": 3,
+      "visits": 0
+    },
+    "boards.ruyisdk.org:8080": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "matrix.ruyisdk.org:8880": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "matrix.ruyisdk.org:2052": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "matrix.ruyisdk.org:8080": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "matrix.ruyisdk.org:2086": {
+      "pageloads": 1,
+      "visits": 0
+    },
+    "matrix.ruyisdk.org:2095": {
+      "pageloads": 1,
+      "visits": 0
+    }
+  }
+}

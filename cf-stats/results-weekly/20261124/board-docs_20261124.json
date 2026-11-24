@@ -1,0 +1,154 @@
+{
+  "host": "board-docs-frontend.pages.dev",
+  "siteTag": "712cd266ae0946899ee783d6f8701fea",
+  "requested_window_local": "20261117000000-20261124000000",
+  "window_local": "20261117000000-20261124000000",
+  "window_utc": [
+    "2026-11-16T16:00:00Z",
+    "2026-11-23T16:00:00Z"
+  ],
+  "window_clamped": false,
+  "window_degraded": false,
+  "total": {
+    "visits": 260,
+    "pageloads": 320
+  },
+  "by_referrer": {
+    "(direct)": {
+      "pageloads": 250,
+      "visits": 250
+    },
+    "bing.com": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "board-docs-frontend.pages.dev": {
+      "pageloads": 40,
+      "visits": 0
+    },
+    "boards.ruyisdk.org": {
+      "pageloads": 20,
+      "visits": 0
+    }
+  },
+  "by_host": {
+    "boards.ruyisdk.org": {
+      "pageloads": 230,
+      "visits": 210
+    },
+    "board-docs-frontend.pages.dev": {
+      "pageloads": 90,
+      "visits": 50
+    }
+  },
+  "by_country": {
+    "CN": {
+      "pageloads": 220,
+      "visits": 200
+    },
+    "US": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "JP": {
+      "pageloads": 60,
+      "visits": 20
+    },
+    "NL": {
+      "pageloads": 10,
+      "visits": 10
+    }
+  },
+  "by_path": {
+    "/": {
+      "pageloads": 70,
+      "visits": 70
+    },
+    "/en/boards/LicheePi4A/YOLOV5s/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/boards/CoM260_Kit/courses/ros2/x86/ch05/lab/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/boards/LicheePi4A/YOLOV5s/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/x86/ch10/lab/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/boards/LicheePi4A/OpenCV/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/K510/GPIO_KEYS/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/RV-STAR/HelloWorld/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/Duo_S/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "/en/boards/K3-Pico-ITX/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/RV-STAR/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/vendors/canaan/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/K510/HelloWorld/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch17/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/K3-Pico-ITX/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch21/lesson/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/LicheePi4A/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/K3-Pico-ITX/HelloWorld/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/ESP32-P4/": {
+      "pageloads": 10,
+      "visits": 0
+    }
+  },
+  "by_deviceType": {
+    "mobile": {
+      "pageloads": 170,
+      "visits": 170
+    },
+    "desktop": {
+      "pageloads": 150,
+      "visits": 90
+    }
+  }
+}

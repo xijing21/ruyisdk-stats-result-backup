@@ -1,0 +1,270 @@
+{
+  "host": "support-matrix-frontend-2cl.pages.dev",
+  "siteTag": "a9527d2051924fa892bce3d748662c4e",
+  "requested_window_local": "20261117000000-20261124000000",
+  "window_local": "20261117000000-20261124000000",
+  "window_utc": [
+    "2026-11-16T16:00:00Z",
+    "2026-11-23T16:00:00Z"
+  ],
+  "window_clamped": false,
+  "window_degraded": false,
+  "total": {
+    "visits": 560,
+    "pageloads": 560
+  },
+  "by_referrer": {
+    "(direct)": {
+      "pageloads": 550,
+      "visits": 550
+    },
+    "www.ecosia.org": {
+      "pageloads": 10,
+      "visits": 10
+    }
+  },
+  "by_host": {
+    "matrix.ruyisdk.org": {
+      "pageloads": 560,
+      "visits": 560
+    }
+  },
+  "by_country": {
+    "CN": {
+      "pageloads": 390,
+      "visits": 390
+    },
+    "US": {
+      "pageloads": 80,
+      "visits": 80
+    },
+    "SG": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "ZA": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "BR": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "AU": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "DE": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "TW": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "PT": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "ES": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "SE": {
+      "pageloads": 10,
+      "visits": 10
+    }
+  },
+  "by_path": {
+    "/": {
+      "pageloads": 70,
+      "visits": 70
+    },
+    "/zh-CN/boards/Duo256m/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/board/LicheePi4A_8_32/Deepin-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/reports/VisionFive2-Ubuntu-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/boards/mangopi_mq_pro/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/reports/Duo_S-BuildRoot-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/STAR64-DietPi-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/STAR64-Armbian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/ESP32C3/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Duo_S-xv6-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/Bit-Brick_K1/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/CoM260_Kit/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/BeagleV-Ahead/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/K230-Ubuntu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/DongshanPI-STU-Fedora-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/DC-ROMA_Mainboard2/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/NeZha/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/CH573F-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo256m-Ubuntu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/board/LicheePi4A_8_32/openEuler-Innovation/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/OrangePi-RV2/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/mangopi_mq_pro-TinaLinux-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Mars-openSUSE-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Premier_P550-Deepin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/TTGO_T_Display-uCOSII-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/mangopi_mq_pro-ArchLinux-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo_S-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/EBC7700-Ubuntu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Bit-Brick_K1-Bianbu-star/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Icicle-Ubuntu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Mars-OpenWrt-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/CH32V208/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Duo_S-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Unmatched-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Mars-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Unmatched-Ubuntu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/NeZha-Ubuntu-README_LTS/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/ESP32C6-Zephyr-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Maix-I_K210-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/STAR64/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/CH32V003/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/board/LicheePi4A_8_32/openKylin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/board/LicheePi4A_8_32/openEuler-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/HengShanPi/": {
+      "pageloads": 10,
+      "visits": 10
+    }
+  },
+  "by_deviceType": {
+    "mobile": {
+      "pageloads": 320,
+      "visits": 320
+    },
+    "desktop": {
+      "pageloads": 240,
+      "visits": 240
+    }
+  }
+}
