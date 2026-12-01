@@ -1,0 +1,126 @@
+{
+  "host": "board-docs-frontend.pages.dev",
+  "siteTag": "712cd266ae0946899ee783d6f8701fea",
+  "requested_window_local": "20261124000000-20261201000000",
+  "window_local": "20261124000000-20261201000000",
+  "window_utc": [
+    "2026-11-23T16:00:00Z",
+    "2026-11-30T16:00:00Z"
+  ],
+  "window_clamped": false,
+  "window_degraded": false,
+  "total": {
+    "visits": 130,
+    "pageloads": 150
+  },
+  "by_referrer": {
+    "(direct)": {
+      "pageloads": 120,
+      "visits": 120
+    },
+    "www.google.com": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "board-docs-frontend.pages.dev": {
+      "pageloads": 20,
+      "visits": 0
+    }
+  },
+  "by_host": {
+    "boards.ruyisdk.org": {
+      "pageloads": 130,
+      "visits": 130
+    },
+    "board-docs-frontend.pages.dev": {
+      "pageloads": 20,
+      "visits": 0
+    }
+  },
+  "by_country": {
+    "CN": {
+      "pageloads": 90,
+      "visits": 90
+    },
+    "JP": {
+      "pageloads": 30,
+      "visits": 20
+    },
+    "US": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "TN": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "KR": {
+      "pageloads": 10,
+      "visits": 0
+    }
+  },
+  "by_path": {
+    "/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/boards/ESP32-P4/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/LicheePi4A/MobilenetV2/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/LicheePi4A/YOLOV5s/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/vendors/xuantie/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch23/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Duo_256m/YOLOv5/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch01/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Jupiter2/YOLOv8/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/Jupiter2/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/riscv/ch22/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/LicheePi3A/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/K3-Pico-ITX/llama-server/": {
+      "pageloads": 10,
+      "visits": 0
+    }
+  },
+  "by_deviceType": {
+    "mobile": {
+      "pageloads": 70,
+      "visits": 70
+    },
+    "desktop": {
+      "pageloads": 80,
+      "visits": 60
+    }
+  }
+}
