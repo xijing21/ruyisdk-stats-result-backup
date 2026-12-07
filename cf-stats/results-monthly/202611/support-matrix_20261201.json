@@ -1,0 +1,1142 @@
+{
+  "host": "support-matrix-frontend-2cl.pages.dev",
+  "siteTag": "a9527d2051924fa892bce3d748662c4e",
+  "requested_window_local": "20261101000000-20261201000000",
+  "window_local": "20261101000000-20261201000000",
+  "window_utc": [
+    "2026-10-31T16:00:00Z",
+    "2026-11-30T16:00:00Z"
+  ],
+  "window_clamped": false,
+  "window_degraded": false,
+  "total": {
+    "visits": 3270,
+    "pageloads": 3410
+  },
+  "by_referrer": {
+    "(direct)": {
+      "pageloads": 3120,
+      "visits": 3120
+    },
+    "www.google.com": {
+      "pageloads": 70,
+      "visits": 70
+    },
+    "www.bing.com": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "gemini.google.com": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "www.ecosia.org": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "ruyisdk.cn": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "duckduckgo.com": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "cn.bing.com": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "www.aocr.org": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "matrix.ruyisdk.org": {
+      "pageloads": 140,
+      "visits": 0
+    }
+  },
+  "by_host": {
+    "matrix.ruyisdk.org": {
+      "pageloads": 3400,
+      "visits": 3260
+    },
+    "support-matrix-frontend-2cl.pages.dev": {
+      "pageloads": 10,
+      "visits": 10
+    }
+  },
+  "by_country": {
+    "SG": {
+      "pageloads": 1420,
+      "visits": 1410
+    },
+    "CN": {
+      "pageloads": 1210,
+      "visits": 1210
+    },
+    "US": {
+      "pageloads": 290,
+      "visits": 290
+    },
+    "DE": {
+      "pageloads": 60,
+      "visits": 50
+    },
+    "HK": {
+      "pageloads": 80,
+      "visits": 30
+    },
+    "BR": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "JP": {
+      "pageloads": 80,
+      "visits": 30
+    },
+    "TR": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "TW": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "VE": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "NL": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "KR": {
+      "pageloads": 30,
+      "visits": 20
+    },
+    "ES": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "PT": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "ZA": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "FR": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "AR": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "AU": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "RU": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "PL": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "SE": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "GB": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "CO": {
+      "pageloads": 10,
+      "visits": 10
+    }
+  },
+  "by_path": {
+    "/": {
+      "pageloads": 220,
+      "visits": 220
+    },
+    "/zh-CN/reports/Mars-NuttX-README/": {
+      "pageloads": 40,
+      "visits": 40
+    },
+    "/reports/": {
+      "pageloads": 40,
+      "visits": 30
+    },
+    "/zh-CN/reports/OrangePi-RV2-Ubuntu-README_LTS/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/reports/RV_STAR-LiteOS-README/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/zh-CN/reports/mangopi_mq_pro-ArchLinux-README/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/board/LicheePi4A_8_32/openEuler-README/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/zh-CN/reports/Premier_P550-Deepin-README/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/zh-CN/boards/Duo256m/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/zh-CN/reports/K230-RT-Thread-README/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/zh-CN/reports/Oz64-NuttX-README/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/zh-CN/reports/CH32V003-Zephyr-README/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/zh-CN/boards/CoM260_Kit/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/reports/CH32V307-RT-Thread-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/boards/ESP32C3/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/boards/BeagleV-Ahead/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/board/CH32V203/FreeRTOS-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/Duo-openEuler-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/LicheeRV_Nano-BuildRoot-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/EBC7700-Ubuntu-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/boards/Bit-Brick_K1/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/board/LicheePi4A_8_32/Armbian-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/reports/Icicle-Yocto-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/ESP32C6-Zephyr-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/Icicle-Ubuntu-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/boards/CH32V208/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/boards/VisionFive/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/boards/STAR64/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/Duo_S-FreeRTOS-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/boards/mangopi_mq_pro/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/Duo-UniProton-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/board/Pioneer/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/boards/CH32V307/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/Unmatched-OpenBSD-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/K230-Ubuntu-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/boards/NeZha/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/reports/VisionFive2-Ubuntu-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/K230-Debian-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/reports/ESP32C2-Zephyr-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/VisionFive2-Ubuntu-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/reports/Oz64-NuttX-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/Unmatched-Debian-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/mangopi_mq_pro-Gentoo-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/CH32V103-FreeRTOS-README_pio/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/Duo256m-FreeRTOS-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/BPI-F3-openKylin-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/DongshanPI-STU-Fedora-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/mangopi_mq_pro-TinaLinux-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/Icicle-BuildRoot-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/reports/K230-NuttX-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/reports/Mars-openKylin-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/reports/Duo_S-BuildRoot-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/reports/Duo_S-RT-Thread-README_RTSmart/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/board/LicheePi4A_8_32/Deepin-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/STAR64-DietPi-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/CH32V203-FreeRTOS-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/reports/Jupiter2-Bianbu-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/reports/K230-Ubuntu-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/reports/Huashan_Pi-BuildRoot-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/VisionFive2-FreeBSD-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/STAR64-Armbian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/VisionFive2-irradium-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/VisionFive2-Deepin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/mangopi_mq_pro-OpenWrt-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/DC-ROMA_Mainboard2/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "/reports/EBC7702-Ubuntu-README_LTS/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/DongshanPI-STU-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/table/": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo256m-openEuler-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/LicheeRV_Dock-Debian-Debian_13/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/OrangePi-RV2/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Jupiter-Bianbu-desktop/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/BPI-F3-Deepin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/CH32V208-LiteOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheePi3A-irradium-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/PIC64GX-Ubuntu-README_LTS/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheeRV_Dock-ArchLinux-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/Pioneer/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/ESP32P4-FreeRTOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/CH582F-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheeRV_Dock-TinaLinux-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/CoM260_Kit-Bianbu-README/": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "/reports/LicheeRV_Nano-Alpine-README/": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "/reports/VisionFive2_Lite-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/board/ArchLinux-README": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/CH32V103-FreeRTOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Mars-NixOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/VisionFive2-NixOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/VisionFive2-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/VisionFive-Deepin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/BPI-F3-Tizen-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/systems/openKylin/": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "/zh-CN/reports/Bit-Brick_K1-Bianbu-star/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheeRV_Nano-FreeRTOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo_S-Ubuntu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Duo_S-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/mangopi_mq-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/NeZha-Ubuntu-README_LTS/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheeRV_Nano-Fedora-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/LicheeRV_Nano-Fedora-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Mars-openKylin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo_S-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/board/Longan_Nano/ThreadX-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheeRV_Nano-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/CH32V303-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Duo_S-xv6-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheePi4A-ArchLinux-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Pinecone-NuttX-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/NeZha-TinaLinux-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Pioneer-openEuler-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/OrangePi-RV2-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Duo256m-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Pioneer-RevyOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/LicheeCluster4A/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Unmatched-openEuler-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/CH32V103/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Mars-openSUSE-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/CM32M433R/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/VisionFive2-ArchLinux-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/RV_STAR-LiteOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo_S-RT-Thread-README_RTSmart/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/DongShanPI-D1s/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/TTGO_T_Display-uCOSII-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/DP1000-EVB/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/LicheeRV_Nano/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/VisionFive2/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/Longan_Nano/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/VisionFive2-Alpine-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/VisionFive2-Fedora-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/CoM260_Kit-openEuler-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheePi3A-Bianbu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/100ASK-Melis-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheePi4A-OpenWrt-README/": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "/zh-CN/reports/mangopi_mq_pro-openSUSE-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/CH582F-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/VisionFive2-openKylin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Premier_P550-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/CoM260_Kit-Bianbu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Mars-OpenWrt-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo256m-BuildRoot-README_v2/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/YouMuPI-Melis-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/STAR64-Deepin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/VisionFive2-Tizen-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/OrangePi-RV2-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/STAR64-Ubuntu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/M0P_Dock-FreeRTOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheePi4A-irradium-README/": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "/reports/Meles-Deepin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/RDC2022-D1s-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/CH32V203-FreeRTOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Maix-I_K210-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/CH32V303-FreeRTOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Unmatched-FreeBSD-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/CH32V003/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/HengShanPi/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheeRV_Nano-Alpine-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Duo-FreeRTOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/BPI-F3-OpenWrt-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Megrez-OpenCloudOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/EBC7702-Ubuntu-README_LTS/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/Unmatched/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh_CN/board/Megrez/Deepin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheePi4A-openEuler-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/mangopi_mq-TinaLinux-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/sheet/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/board/M1s/BuildRoot-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo256m-RT-Thread-README_RTSmart/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/CH573F-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/OrangePi-RV2-OpenWrt-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo256m-Ubuntu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/HengShanPi-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/Jupiter/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/CH32V003-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Megrez-Fedora-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/LicheePi4A-RevyOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Longan_Nano-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/CH32V307-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Longan_Nano-Zephyr-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Pinecone-NuttX-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/STAR64-Deepin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Duo256m-NixOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo256m-NixOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/100ASK/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/Megrez/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/EBC7700/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/M0s-FreeRTOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/list": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/mangopi_mq_pro-NetBSD-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/LicheeCluster4A-RevyOS-README_lpi4a/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/TinyVision-Melis-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Mars-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Unmatched-Ubuntu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/Mars/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/LicheePi3A-Bianbu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/TinyVision-Melis-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/mangopi_mq_pro-xv6-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/LicheePi3A/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo-Alpine-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/ESP32C6/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/board/LicheePi4A_8_32/openKylin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/BPI-F3-Bianbu-minimal/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheePi4A-RevyOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/Tang_Mega_138K/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/ESP32P4-FreeRTOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/mangopi_mq_pro-Deepin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/M0sense/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/BPI-F3-openHarmony-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo_S-NixOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Unmatched-openKylin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/VisionFive-Armbian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Muse_Pi_Pro-Bianbu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/VisionFive2-Zephyr-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/board/LicheePi4A_8_32/openEuler-Innovation/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/CH32V103-FreeRTOS-README_pio/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Duo256m-Yocto-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo256m-Yocto-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/CH32V103-FreeRTOS-README/Makefile": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/CH32V203-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/DongshanPI-STU-postmarketOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo_S-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/VisionFive2-Armbian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Icicle-Ubuntu-README_LTS/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/TTGO_T_Display-ThreadX-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Muse_Pi_Pro-openEuler-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/Icicle/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/DongshanPI-STU/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheeRV_Dock-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/BPI-F3/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheePi4A-Armbian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/LicheePi3A/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/K3-Pico-ITX-Bianbu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Mars-Ubuntu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/VisionFive2_Lite-Ubuntu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Bit-Brick_K1-Armbian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/CH32V307-FreeRTOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/Jupiter2/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/zh-CN/systems/BredOS/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/zh-CN/boards/K230/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/zh-CN/reports/CoM260_Kit-BuildRoot-README/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/LicheePi4A/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/zh-CN/reports/BPI-F3-Alpine-README/": {
+      "pageloads": 10,
+      "visits": 0
+    }
+  },
+  "by_deviceType": {
+    "desktop": {
+      "pageloads": 2380,
+      "visits": 2250
+    },
+    "mobile": {
+      "pageloads": 1030,
+      "visits": 1020
+    }
+  }
+}

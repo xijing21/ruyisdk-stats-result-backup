@@ -1,0 +1,398 @@
+{
+  "host": "board-docs-frontend.pages.dev",
+  "siteTag": "712cd266ae0946899ee783d6f8701fea",
+  "requested_window_local": "20261101000000-20261201000000",
+  "window_local": "20261101000000-20261201000000",
+  "window_utc": [
+    "2026-10-31T16:00:00Z",
+    "2026-11-30T16:00:00Z"
+  ],
+  "window_clamped": false,
+  "window_degraded": false,
+  "total": {
+    "visits": 830,
+    "pageloads": 1080
+  },
+  "by_referrer": {
+    "(direct)": {
+      "pageloads": 800,
+      "visits": 800
+    },
+    "www.google.com": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "bing.com": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "board-docs-frontend.pages.dev": {
+      "pageloads": 100,
+      "visits": 0
+    },
+    "boards.ruyisdk.org": {
+      "pageloads": 150,
+      "visits": 0
+    }
+  },
+  "by_host": {
+    "boards.ruyisdk.org": {
+      "pageloads": 880,
+      "visits": 730
+    },
+    "board-docs-frontend.pages.dev": {
+      "pageloads": 200,
+      "visits": 100
+    }
+  },
+  "by_country": {
+    "CN": {
+      "pageloads": 530,
+      "visits": 460
+    },
+    "US": {
+      "pageloads": 190,
+      "visits": 170
+    },
+    "SG": {
+      "pageloads": 150,
+      "visits": 100
+    },
+    "JP": {
+      "pageloads": 150,
+      "visits": 60
+    },
+    "NL": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "TN": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "BR": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "HK": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "KR": {
+      "pageloads": 10,
+      "visits": 0
+    }
+  },
+  "by_path": {
+    "/": {
+      "pageloads": 170,
+      "visits": 170
+    },
+    "/en/boards/LicheePi4A/YOLOV5s/": {
+      "pageloads": 40,
+      "visits": 40
+    },
+    "/boards/K230D": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/boards/Jupiter2/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/boards/CoM260_Kit/": {
+      "pageloads": 40,
+      "visits": 20
+    },
+    "/en/boards/LicheePi4A/OpenCV/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/x86/ch01/lesson/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/boards/CoM260_Kit/courses/ros2/x86/ch05/lab/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/boards/LicheePi4A/YOLOV5s/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/x86/ch10/lab/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/boards/LicheePi4A/MobilenetV2/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Premier_P550/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch08/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Duo_256m/YOLOv8/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/Duo_S/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Meles/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch01/lesson/": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/riscv/ch22/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/Duo_S/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/riscv/ch07/lab/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/LicheePi4A/OpenCV/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Duo_256m/HelloWorld/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Duo_256m/YOLOv5/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/Premier_P550/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/RV-STAR/HelloWorld/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/BPI-F3/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/K510/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Jupiter2/YOLOv8/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/x86/ch08/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Duo_S/Pico-ePaper-2.13/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/vendors/canaan/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/ESP32-P4/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch12/lab/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/K510/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/vendors/xuantie/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch23/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Duo_S/Mailbox-test/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/K510/GPIO_KEYS/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/riscv/ch10/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/LicheePi4A/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/riscv/ch04/lab/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/K510/HelloWorld/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch17/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/Duo_256m/YOLOv11/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/x86/ch03/lab/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/K510/GPIO_KEYS/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/Premier_P550/HelloWorld/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/x86/ch06/lab/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/K3-Pico-ITX/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/RV-STAR/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/Duo_256m/face-detection/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/LicheePi4A/HelloWorld/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/LicheePi4A/YOLOV5n/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/vendors/eswin/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/K3-Pico-ITX/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/K3-Pico-ITX/HelloWorld/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/Duo/Coremark/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/LicheePi3A/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/K3-Pico-ITX/courses/ros2/riscv/ch03/lesson/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/ESP32-P4/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/K3-Pico-ITX/llama-server/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch19/lesson/": {
+      "pageloads": 30,
+      "visits": 0
+    },
+    "/boards/BPI-CANMV-K230D-Zero/os-installation/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/VisionFive2Lite/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/Meles/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch21/lesson/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/Duo_256m/Coremark/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/Jupiter2/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/Duo/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/LicheePi4A/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/Duo_256m/": {
+      "pageloads": 20,
+      "visits": 0
+    },
+    "/boards/CoM260_Kit/courses/ros2/": {
+      "pageloads": 10,
+      "visits": 0
+    }
+  },
+  "by_deviceType": {
+    "desktop": {
+      "pageloads": 700,
+      "visits": 450
+    },
+    "mobile": {
+      "pageloads": 380,
+      "visits": 380
+    }
+  }
+}
