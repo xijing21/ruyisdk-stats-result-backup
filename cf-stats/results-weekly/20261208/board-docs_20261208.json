@@ -1,0 +1,174 @@
+{
+  "host": "board-docs-frontend.pages.dev",
+  "siteTag": "712cd266ae0946899ee783d6f8701fea",
+  "requested_window_local": "20261201000000-20261208000000",
+  "window_local": "20261201000000-20261208000000",
+  "window_utc": [
+    "2026-11-30T16:00:00Z",
+    "2026-12-07T16:00:00Z"
+  ],
+  "window_clamped": false,
+  "window_degraded": false,
+  "total": {
+    "visits": 250,
+    "pageloads": 290
+  },
+  "by_referrer": {
+    "(direct)": {
+      "pageloads": 250,
+      "visits": 250
+    },
+    "board-docs-frontend.pages.dev": {
+      "pageloads": 20,
+      "visits": 0
+    },
+    "boards.ruyisdk.org": {
+      "pageloads": 20,
+      "visits": 0
+    }
+  },
+  "by_host": {
+    "boards.ruyisdk.org": {
+      "pageloads": 270,
+      "visits": 250
+    },
+    "board-docs-frontend.pages.dev": {
+      "pageloads": 20,
+      "visits": 0
+    }
+  },
+  "by_country": {
+    "CN": {
+      "pageloads": 220,
+      "visits": 210
+    },
+    "AE": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "SG": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "US": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "PK": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "DE": {
+      "pageloads": 20,
+      "visits": 0
+    },
+    "JP": {
+      "pageloads": 10,
+      "visits": 0
+    }
+  },
+  "by_path": {
+    "/": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "/boards/VisionFive2Lite/HelloWorld/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/boards/Duo_256m/YOLOv5/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/boards/ESP32-P4/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/en/boards/Duo_256m/mailbox-test/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/x86/ch22/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/Duo_256m/YOLOv11/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Premier_P550/": {
+      "pageloads": 20,
+      "visits": 10
+    },
+    "/en/boards/SG2044EVB": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/x86/ch03/lab/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/VisionFive2Lite/GPIO_PUD/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/x86/ch19/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/K510/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Duo/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/Jupiter2/onnxruntime/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/V100-C2201/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/riscv/ch22/lab/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Duo_256m/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/vendors/sophgo/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/Jupiter2/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/Pioneer/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch26/lesson/": {
+      "pageloads": 10,
+      "visits": 0
+    }
+  },
+  "by_deviceType": {
+    "mobile": {
+      "pageloads": 170,
+      "visits": 170
+    },
+    "desktop": {
+      "pageloads": 120,
+      "visits": 80
+    }
+  }
+}
