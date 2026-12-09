@@ -2,8 +2,8 @@ name: RuyiSDK Stats Collect & Archive
 
 on:
   schedule:
-    - cron: '22 0 * * 2'      # 每周二 UTC 00:22 = 北京 08:22 → 周度
-    - cron: '22 0 1 * *'      # 每月 1 日 UTC 00:22 = 北京 08:22 → 月度（归结上月）
+    - cron: '17 2 * * 2'      # 每周二 UTC 02:17 = 北京 10:17 → 周度（避开整点与 UTC 午夜拥堵）
+    - cron: '17 2 1 * *'      # 每月 1 日 UTC 02:17 = 北京 10:17 → 月度（归结上月）
   workflow_dispatch:
     inputs:
       period:
@@ -52,8 +52,8 @@ jobs:
           if [ -n "$SCHED" ]; then
             # schedule 事件：用 cron 表达式锚定原本归属的周期，延迟执行也能识别
             case "$SCHED" in
-              '22 0 * * 2') P="weekly";;
-              '22 0 1 * *') P="monthly";;
+              '17 2 * * 2') P="weekly";;
+              '17 2 1 * *') P="monthly";;
               *)
                 echo "::warning::未识别的 cron=$SCHED，按执行日兜底判定"
                 P=""
