@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       period:
-        description: 'auto=按触发日判定(周二=weekly,1日=monthly);非采集日手动采集请显式选择'
+        description: '按北京时间周期日判定：周二=weekly，1日=monthly；不满足周期日则不采集'
         type: choice
         options: [auto, weekly, monthly, both]
         default: auto
@@ -37,25 +37,61 @@ jobs:
         id: periods
         run: |
           set -e
+          SCHED="${{ github.event.schedule }}"
           IN="${{ github.event.inputs.period }}"
           DOW=$(TZ=Asia/Shanghai date +%u)       # 1=Mon ... 7=Sun
           DOM=$(TZ=Asia/Shanghai date +%d)
-          case "$IN" in
-            weekly)  P="weekly";;
-            monthly) P="monthly";;
-            both)    P="weekly monthly";;
-            auto)
-              P=""
-              [ "$DOW" = "2" ]  && P="weekly"
-              [ "$DOM" = "01" ] && P="${P:+$P }monthly"
-              ;;
-          esac
+          BJ_DATE=$(TZ=Asia/Shanghai date +%Y%m%d)
+          # 目标周期锚点：与运行时钟解耦
+          # weekly  = 最近一个周二（<= 今天），延迟到周三/周四仍归属本周二
+          # monthly = 执行月的上一个月，即数据所属月
+          DAYS_BACK=$(( (DOW - 2 + 7) % 7 ))
+          TARGET_TUE=$(TZ=Asia/Shanghai date -d "${BJ_DATE} -${DAYS_BACK} days" +%Y%m%d)
+          TARGET_MONTH=$(TZ=Asia/Shanghai date -d "$(TZ=Asia/Shanghai date +%Y%m)01 -1 month" +%Y%m)
+
+          if [ -n "$SCHED" ]; then
+            # schedule 事件：用 cron 表达式锚定原本归属的周期，延迟执行也能识别
+            case "$SCHED" in
+              '22 0 * * 2') P="weekly";;
+              '22 0 1 * *') P="monthly";;
+              *)
+                echo "::warning::未识别的 cron=$SCHED，按执行日兜底判定"
+                P=""
+                [ "$DOW" = "2" ]  && P="weekly"
+                [ "$DOM" = "01" ] && P="${P:+$P }monthly"
+                ;;
+            esac
+          else
+            [ -z "$IN" ] && IN="auto"
+            # 手动 dispatch：显式输入也必须满足对应周期日；auto 按执行日判定
+            case "$IN" in
+              weekly)  [ "$DOW" = "2" ]  && P="weekly"  || P="";;
+              monthly) [ "$DOM" = "01" ] && P="monthly" || P="";;
+              both|auto)
+                P=""
+                [ "$DOW" = "2" ]  && P="weekly"
+                [ "$DOM" = "01" ] && P="${P:+$P }monthly"
+                ;;
+            esac
+          fi
+
+          # 预检查：目标周期已成功归档则剔除，避免双线触发重复写入
+          KEEP=""
+          for C in $P; do
+            if [ "$C" = "weekly" ]; then T="$TARGET_TUE"; else T="$TARGET_MONTH"; fi
+            if python web-stats/check_archived.py --period "$C" --target "$T"; then
+              echo "::notice::period=$C 目标($T)已归档，本次跳过"
+            else
+              KEEP="${KEEP:+$KEEP }$C"
+            fi
+          done
+          P="$KEEP"
           if [ -z "$P" ]; then
-            echo "::notice::非采集日且 period=auto，本次不采集（手动采集请显式选 weekly/monthly/both）"
+            echo "::notice::没有需要采集的周期（已全部归档或非采集日）"
             P="none"
           fi
           echo "periods=$P" >> "$GITHUB_OUTPUT"
-          echo "[periods] $P"
+          echo "[periods] $P (trigger=${SCHED:-dispatch:$IN})"
 
       # ==== 1. CF 采集（最高优先级; 含 JSON 归档 + csv 登记含 TOTAL 维护, 一步闭环） ====
       # cf_stats.py 接口: --period {weekly,monthly} 必填
@@ -103,6 +139,8 @@ jobs:
         run: node screenshot.mjs
         env:
           VSM_COOKIE: ${{ secrets.VSM_COOKIE }}
+          # 仅传周期标识（不含日期）：monthly 延迟补采时仍按数据所属月建目录
+          PERIODS: ${{ steps.periods.outputs.periods }}
 
       - name: Get result directories
         if: steps.periods.outputs.periods != 'none'

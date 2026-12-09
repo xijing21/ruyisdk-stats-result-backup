@@ -7,12 +7,15 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 // ========== 时间与日期 ==========
+// 文件名用执行时间；月度归档目录用数据所属的上一个月。
 const now = new Date();
 const year = now.getUTCFullYear();
-const month = now.getUTCMonth() + 1;
+const month0 = now.getUTCMonth();   // 0-based: 0=1月 ... 11=12月
 const day = now.getUTCDate();
-const dateStr = `${year}${String(month).padStart(2, '0')}${String(day).padStart(2, '0')}`;
-const monthStr = `${year}${String(month).padStart(2, '0')}`;
+const dateStr = `${year}${String(month0 + 1).padStart(2, '0')}${String(day).padStart(2, '0')}`;
+// 月度归档目录取数据所属的上一个月；Date.UTC 月份参数是 0-based，减 1 即上月
+const prev = new Date(Date.UTC(year, month0 - 1, 1));
+const monthStr = prev.toISOString().slice(0, 7).replace('-', '');
 
 // ========== 日期判断 ==========
 function isFirstDayOfMonth(d) {
@@ -30,12 +33,16 @@ function isTuesday(d) {
 }
 
 // ========== 确定输出目录（可能同时存两个） ==========
+// workflow 传入 PERIODS 周期标识（不含日期）：weekly 用执行日目录，monthly 用数据所属月目录。
+// 这样 monthly 延迟到 2 号补采时仍进正确的月度目录，不会落进 weekly 或误读旧目录。
+// 无 env 时（本地直跑）按原日期判断兜底。
+const periods = (process.env.PERIODS || '').trim().split(/\s+/).filter(Boolean);
 const dirs = [];
 
-if (isTuesday(now)) {
+if (periods.includes('weekly') || (periods.length === 0 && isTuesday(now))) {
     dirs.push(path.join(__dirname, 'results-weekly', dateStr));
 }
-if (isFirstDayOfMonth(now)) {
+if (periods.includes('monthly') || (periods.length === 0 && isFirstDayOfMonth(now))) {
     dirs.push(path.join(__dirname, 'results-monthly', monthStr));
 }
 // 手动触发或非约定日期时，仍保存到 results-weekly
