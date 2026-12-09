@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       period:
-        description: '按北京时间周期日判定：周二=weekly，1日=monthly；不满足周期日则不采集'
+        description: 'weekly/monthly/both=显式指定周期,可任意日补采(已归档自动跳过);auto=按执行日判定(周二=weekly,1日=monthly)'
         type: choice
         options: [auto, weekly, monthly, both]
         default: auto
@@ -63,11 +63,14 @@ jobs:
             esac
           else
             [ -z "$IN" ] && IN="auto"
-            # 手动 dispatch：显式输入也必须满足对应周期日；auto 按执行日判定
+            # 手动 dispatch：weekly/monthly/both 显式指定目标周期，不受执行日限制，
+            # 支持任意日补采；是否真正采集由下方预检查决定（已归档则跳过，未归档则补采）。
+            # auto 保留"按北京时间执行日判定"的语义。
             case "$IN" in
-              weekly)  [ "$DOW" = "2" ]  && P="weekly"  || P="";;
-              monthly) [ "$DOM" = "01" ] && P="monthly" || P="";;
-              both|auto)
+              weekly)  P="weekly";;
+              monthly) P="monthly";;
+              both)    P="weekly monthly";;
+              auto)
                 P=""
                 [ "$DOW" = "2" ]  && P="weekly"
                 [ "$DOM" = "01" ] && P="${P:+$P }monthly"
