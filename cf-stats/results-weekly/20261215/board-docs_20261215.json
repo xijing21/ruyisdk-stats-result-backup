@@ -1,0 +1,142 @@
+{
+  "host": "board-docs-frontend.pages.dev",
+  "siteTag": "712cd266ae0946899ee783d6f8701fea",
+  "requested_window_local": "20261208000000-20261215000000",
+  "window_local": "20261208000000-20261215000000",
+  "window_utc": [
+    "2026-12-07T16:00:00Z",
+    "2026-12-14T16:00:00Z"
+  ],
+  "window_clamped": false,
+  "window_degraded": false,
+  "total": {
+    "visits": 130,
+    "pageloads": 210
+  },
+  "by_referrer": {
+    "(direct)": {
+      "pageloads": 120,
+      "visits": 120
+    },
+    "www.aocr.org": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "board-docs-frontend.pages.dev": {
+      "pageloads": 30,
+      "visits": 0
+    },
+    "boards.ruyisdk.org": {
+      "pageloads": 50,
+      "visits": 0
+    }
+  },
+  "by_host": {
+    "boards.ruyisdk.org": {
+      "pageloads": 140,
+      "visits": 90
+    },
+    "board-docs-frontend.pages.dev": {
+      "pageloads": 70,
+      "visits": 40
+    }
+  },
+  "by_country": {
+    "CN": {
+      "pageloads": 120,
+      "visits": 90
+    },
+    "US": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "NL": {
+      "pageloads": 40,
+      "visits": 10
+    },
+    "JP": {
+      "pageloads": 20,
+      "visits": 0
+    }
+  },
+  "by_path": {
+    "/": {
+      "pageloads": 50,
+      "visits": 40
+    },
+    "/boards/K3-Pico-ITX/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/V100-C2201/Coremark/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/Duo_256m/2048/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch23/lab/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/courses/ros2/x86/ch26/lesson/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/BPI-F3/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/CoM260_Kit/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/LicheePi4A/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/en/boards/LicheePi3A/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/courses/ros2/x86/ch10/lesson/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/CoM260_Kit/courses/ros2/x86/ch15/lesson/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch14/lesson/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/K510/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/Duo/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/BPI-CANMV-K230D-Zero/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/CoM260_Kit/courses/ros2/riscv/ch11/lesson/": {
+      "pageloads": 10,
+      "visits": 0
+    }
+  },
+  "by_deviceType": {
+    "desktop": {
+      "pageloads": 140,
+      "visits": 70
+    },
+    "mobile": {
+      "pageloads": 70,
+      "visits": 60
+    }
+  }
+}

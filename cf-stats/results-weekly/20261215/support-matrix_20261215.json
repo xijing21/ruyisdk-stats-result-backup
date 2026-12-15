@@ -1,0 +1,290 @@
+{
+  "host": "support-matrix-frontend-2cl.pages.dev",
+  "siteTag": "a9527d2051924fa892bce3d748662c4e",
+  "requested_window_local": "20261208000000-20261215000000",
+  "window_local": "20261208000000-20261215000000",
+  "window_utc": [
+    "2026-12-07T16:00:00Z",
+    "2026-12-14T16:00:00Z"
+  ],
+  "window_clamped": false,
+  "window_degraded": false,
+  "total": {
+    "visits": 460,
+    "pageloads": 530
+  },
+  "by_referrer": {
+    "(direct)": {
+      "pageloads": 420,
+      "visits": 420
+    },
+    "www.bing.com": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "riscv-distros.org": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "www.google.com": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "matrix.ruyisdk.org": {
+      "pageloads": 70,
+      "visits": 0
+    }
+  },
+  "by_host": {
+    "matrix.ruyisdk.org": {
+      "pageloads": 530,
+      "visits": 460
+    }
+  },
+  "by_country": {
+    "CN": {
+      "pageloads": 260,
+      "visits": 260
+    },
+    "US": {
+      "pageloads": 60,
+      "visits": 60
+    },
+    "HK": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "SG": {
+      "pageloads": 30,
+      "visits": 30
+    },
+    "BR": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "DE": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "MX": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "PL": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "AT": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "CA": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "KR": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "AM": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "NL": {
+      "pageloads": 30,
+      "visits": 0
+    },
+    "GB": {
+      "pageloads": 30,
+      "visits": 0
+    },
+    "GE": {
+      "pageloads": 10,
+      "visits": 0
+    }
+  },
+  "by_path": {
+    "/": {
+      "pageloads": 50,
+      "visits": 40
+    },
+    "/zh-CN/reports/VisionFive2-Fedora-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/": {
+      "pageloads": 30,
+      "visits": 20
+    },
+    "/reports/Duo-RT-Thread-README/": {
+      "pageloads": 20,
+      "visits": 20
+    },
+    "/zh-CN/boards/NeZha-D1s/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/board/Longan_Nano/ThreadX-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/STAR64-Yocto-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/Maix-I_K210/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/PIC64GX/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/K3-Pico-ITX/Bianbu/README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CH32V307/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheeRV_Dock-ArchLinux-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/NeZha/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/Pioneer-RevyOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/RDC2022-D1s-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Mars-Debian-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/ESP32C3-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/table/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Duo_S-xv6-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/list/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/Duo_S/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/BPI-F3/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Bit-Brick_K1-Bianbu-star/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/board/CH32V203/FreeRTOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/RV_STAR/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/CoM260_Kit/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Icicle-Ubuntu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/RV_STAR/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/YouMuPI/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/CH32V203-FreeRTOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/LicheeRV_Dock-NixOS-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/reports/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Muse_Pi_Pro-Bianbu-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/STAR64/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/LicheePi3A-Fedora-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/Premier_P550-Deepin-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/boards/mangopi_mq/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/boards/OrangePi-R2S/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/reports/ESP32C3-RT-Thread-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/board/Pioneer/Fedora-README/": {
+      "pageloads": 10,
+      "visits": 10
+    },
+    "/zh-CN/table/": {
+      "pageloads": 20,
+      "visits": 0
+    },
+    "/boards/K510/": {
+      "pageloads": 10,
+      "visits": 0
+    },
+    "/boards/Jupiter2/": {
+      "pageloads": 20,
+      "visits": 0
+    }
+  },
+  "by_deviceType": {
+    "desktop": {
+      "pageloads": 300,
+      "visits": 260
+    },
+    "mobile": {
+      "pageloads": 230,
+      "visits": 200
+    }
+  }
+}
